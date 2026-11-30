@@ -34,7 +34,7 @@ export const PORTFOLIO_DATA = {
     linkedin: "https://www.linkedin.com/in/jofether-mendoza-ba8369436",
     twitter: "https://x.com/yomanyoman12345",
     instagram: "https://www.instagram.com/arkaybnidyetong/",
-    resumeUrl: "/resume.pdf",
+    resumeUrl: "/Resume - Jofether Mendoza",
   },
 
   highlights: [
@@ -121,18 +121,19 @@ export const PORTFOLIO_DATA = {
       tech: ["Financial Administration", "Inventory Management", "Data Accuracy", "Operations"],
     },
     {
+      role: "Managing Head for Jemuel Recreational Hub",
+      company: "Godsglory and Legacy Corporation, Candelaria, Quezon",
+      period: "February 2019 — Present",
+      description: "Streamlined administrative systems, data reporting, and operational protocols, demonstrating strong problem-solving and project management capabilities.",
+      tech: ["Project Management", "Process Optimization", "Data Reporting", "Administration"],
+    },
+    {
       role: "Web Developer",
       company: "Batangas State University (IPDO)",
       period: "June 2025 — July 2025",
       description: "Engineered a dynamic web application utilizing PHP and integrated role-based access control (RBAC) to securely manage institutional workflows.",
       tech: ["PHP", "RBAC", "Database Integration", "Web Development"],
     },
-    {
-      role: "Managing Head for Jemuel Recreational Hub",
-      company: "Godsglory and Legacy Corporation, Candelaria, Quezon",
-      period: "February 2019 — June 2022",
-      description: "Streamlined administrative systems, data reporting, and operational protocols, demonstrating strong problem-solving and project management capabilities.",
-      tech: ["Project Management", "Process Optimization", "Data Reporting", "Administration"],
-    },
+    
   ] as Experience[],
 };
