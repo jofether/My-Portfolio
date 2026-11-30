@@ -33,8 +33,8 @@ export const PORTFOLIO_DATA = {
     github: "https://github.com/jofether",
     linkedin: "https://www.linkedin.com/in/jofether-mendoza-ba8369436",
     twitter: "https://x.com/yomanyoman12345",
-    instagram: "https://www.instagram.com/arkaybnidyetong/",
-    resumeUrl: "/Resume - Jofether Mendoza",
+    instagram: "https://www.instagram.com/jethers__?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw==",
+    resumeUrl: "/Resume - Jofether Mendoza.pdf",
   },
 
   highlights: [
