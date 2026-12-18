@@ -140,15 +140,20 @@ export default function Chatbot() {
                   <motion.div
                     initial={{ opacity: 0, y: 8 }}
                     animate={{ opacity: 1, y: 0 }}
+                    role="status"
+                    aria-label="AI is typing"
                     className="flex items-end gap-2"
                   >
                     <div className="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-accent to-accent-cyan text-white">
                       <Sparkles className="h-3.5 w-3.5" />
                     </div>
-                    <div className="flex items-center gap-1 rounded-2xl rounded-bl-md border border-slate-200/70 bg-white/80 px-4 py-3 dark:border-white/10 dark:bg-white/[0.06]">
-                      <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-foreground/40" />
-                      <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-foreground/40 [animation-delay:120ms]" />
-                      <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-foreground/40 [animation-delay:240ms]" />
+                    <div className="flex items-center gap-1.5 rounded-2xl rounded-bl-md border border-slate-200/70 bg-white/80 px-4 py-3 dark:border-white/10 dark:bg-white/[0.06]">
+                      <span className="text-[13px] font-medium text-foreground/70">Typing</span>
+                      <span aria-hidden="true" className="flex items-center gap-1 pl-0.5">
+                        <span className="h-2 w-2 animate-bounce rounded-full bg-accent" />
+                        <span className="h-2 w-2 animate-bounce rounded-full bg-accent [animation-delay:120ms]" />
+                        <span className="h-2 w-2 animate-bounce rounded-full bg-accent [animation-delay:240ms]" />
+                      </span>
                     </div>
                   </motion.div>
                 )}
