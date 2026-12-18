@@ -9,6 +9,20 @@ type Message = {
   content: string;
 };
 
+function formatAiResponse(content: string) {
+  const formattedContent = content.replace(/([.!?:])\s+(?=\d+[.)]\s+)/g, "$1\n");
+
+  return formattedContent.split(/(\*\*[^*]+\*\*)/g).map((part, index) =>
+    part.startsWith("**") && part.endsWith("**") ? (
+      <strong key={index} className="font-semibold text-foreground">
+        {part.slice(2, -2)}
+      </strong>
+    ) : (
+      part
+    )
+  );
+}
+
 export default function Chatbot() {
   const [isOpen, setIsOpen] = useState(false);
   const [input, setInput] = useState("");
@@ -132,7 +146,11 @@ export default function Chatbot() {
                           : "rounded-2xl rounded-bl-md border border-slate-200/70 bg-white/80 text-foreground/90 dark:border-white/10 dark:bg-white/[0.06]"
                       }`}
                     >
-                      {msg.content}
+                      {msg.role === "ai" ? (
+                        <span className="whitespace-pre-line">{formatAiResponse(msg.content)}</span>
+                      ) : (
+                        msg.content
+                      )}
                     </div>
                   </motion.div>
                 ))}
